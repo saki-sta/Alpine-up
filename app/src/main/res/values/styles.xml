@@ -1,0 +1,6 @@
+<resources>
+    <style name="AlpineBox" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/sky</item>
+    </style>
+    <color name="sky">#1766b0</color>
+</resources>

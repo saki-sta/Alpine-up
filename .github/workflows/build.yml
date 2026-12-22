@@ -5,8 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack the project if it was uploaded as a ZIP
-        run: if [ -f AlpineBox.zip ]; then unzip -oq AlpineBox.zip -x '.github/*'; fi
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
